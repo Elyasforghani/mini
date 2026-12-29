@@ -181,8 +181,8 @@ export function AboutView() {
                   a concise document.
                 </p>
                 <a
-                  href="/nextoffice-cv.html"
-                  download="nextoffice-cv.html"
+                  href="/elyas-cv.html"
+                  download="elyas-cv.html"
                   className="inline-flex items-center gap-3 px-4 py-2 rounded-[2px] border border-[#4d585433] text-[13px] text-[#4d5854] hover:border-[#4d5854] hover:bg-[#f7f8f7] transition-all"
                 >
                   <EmblemMark className="w-4 h-4" />

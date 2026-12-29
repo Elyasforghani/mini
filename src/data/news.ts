@@ -25,14 +25,14 @@ export const NEWS_CATEGORIES: NewsCategory[] = [
 
 export const NEWS_ITEMS: NewsItem[] = [
   {
-    slug: "nedarag-guesthouse-world-architecture-festival-winner",
-    title: "Nedarag Guesthouse is a World Architecture Festival Winner",
+    slug: "terracotta-ridge-retreat-architecture-award-winner",
+    title: "Terracotta Ridge Retreat is a World Architecture Festival Winner",
     category: "Awards",
     date: "November 25, 2026",
     image: "/images/proj-desert-1.png",
     aspect: "square",
     body: [
-      "We are honored to share that Nedarag Guesthouse has been selected as a category winner at the World Architecture Festival 2026, recognized by the international jury for its restrained material palette and climate-responsive spatial sequence.",
+      "We are honored to share that Terracotta Ridge Retreat has been selected as a category winner at the World Architecture Festival 2026, recognized by the international jury for its restrained material palette and climate-responsive spatial sequence.",
       "Built from compressed local earth and stone along an arid plateau ridge, the project minimizes embodied energy while framing dramatic shifts in twilight and desert silence.",
       "Our deepest thanks go to the local craftspeople, structural collaborators, and clients whose patience and trust shaped every threshold of the building.",
     ],

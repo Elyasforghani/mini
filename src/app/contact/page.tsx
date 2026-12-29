@@ -27,27 +27,27 @@ export default function ContactPage() {
               <h2 className="text-[11px] uppercase tracking-[1.5px] text-[#8f9592] mb-1">
                 Address
               </h2>
-              <p>No.9, 16th Alley, Hasan-e-Seyf St.</p>
-              <p>Shahrak Gharb, Tehran, Iran.</p>
+              <p>No. 24, 5th Cypress St., West Quarter</p>
+              <p>Unit 3B, Studio District, Lisbon, Portugal</p>
             </div>
             <div>
               <h2 className="text-[11px] uppercase tracking-[1.5px] text-[#8f9592] mb-1">
                 Postal Code
               </h2>
-              <p>1466744341</p>
+              <p>1250-148</p>
             </div>
             <div>
               <h2 className="text-[11px] uppercase tracking-[1.5px] text-[#8f9592] mb-1">
                 Phone Number
               </h2>
-              <p>Iran: +98 21 8836 8022</p>
-              <p>UAE: +971 4 388 4120</p>
+              <p>Lisbon: +351 21 555 0194</p>
+              <p>London: +44 20 7946 0821</p>
             </div>
             <div>
               <h2 className="text-[11px] uppercase tracking-[1.5px] text-[#8f9592] mb-1">
                 Fax
               </h2>
-              <p>+98 21 8836 8023</p>
+              <p>+351 21 555 0195</p>
             </div>
             <div>
               <h2 className="text-[11px] uppercase tracking-[1.5px] text-[#8f9592] mb-1">
@@ -78,8 +78,8 @@ export default function ContactPage() {
               <h2 className="text-[11px] uppercase tracking-[1.5px] text-[#8f9592] mb-1">
                 Working Hours
               </h2>
-              <p>8:30 A.M. to 6:00 P.M.</p>
-              <p className="text-[#8f9592]">Saturday to Wednesday</p>
+              <p>9:00 A.M. to 6:30 P.M.</p>
+              <p className="text-[#8f9592]">Monday to Friday</p>
             </div>
 
             <div>
@@ -118,8 +118,8 @@ export default function ContactPage() {
             </div>
 
             <div className="pt-2 space-y-1 text-[11px] text-[#8f9592]">
-              <p>Studio Architecture Archive</p>
-              <p>UI/UX: Minimalist Folio Edition</p>
+              <p>Elyas Digital Archive</p>
+              <p>Design &amp; Engineering: Elyas Studio</p>
             </div>
           </div>
 
@@ -133,7 +133,7 @@ export default function ContactPage() {
               />
               <div className="absolute inset-x-3 bottom-3 flex items-center justify-center gap-2 px-3 py-2 rounded-[4px] bg-[#ffffff9e] backdrop-blur-[4px] translate-y-0 opacity-100 md:translate-y-14 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 transition-all duration-350">
                 <a
-                  href="https://maps.google.com/?q=35.758,51.375"
+                  href="https://maps.google.com/?q=38.7223,-9.1393"
                   target="_blank"
                   rel="noreferrer"
                   className="text-[12px] text-[#4d5854] hover:text-[#e11d2e] transition-colors"
@@ -142,7 +142,7 @@ export default function ContactPage() {
                 </a>
                 <span className="text-[#8f9592] text-[10px]">/</span>
                 <a
-                  href="https://maps.apple.com/?ll=35.758,51.375"
+                  href="https://maps.apple.com/?ll=38.7223,-9.1393"
                   target="_blank"
                   rel="noreferrer"
                   className="text-[12px] text-[#4d5854] hover:text-[#e11d2e] transition-colors"

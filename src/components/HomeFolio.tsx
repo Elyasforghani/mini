@@ -138,7 +138,7 @@ export function HomeFolio() {
                   Elyas Studio
                 </p>
                 <p className="text-[#8f9592]">
-                  An architectural practice founded in 2004, exploring climatic
+                  An architectural practice founded in 2018, exploring climatic
                   adaptability, kinetic envelopes, and quiet spatial clarity
                   across contemporary buildings.
                 </p>
