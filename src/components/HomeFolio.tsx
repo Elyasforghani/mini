@@ -82,8 +82,10 @@ export function HomeFolio() {
               }`}
             >
               <span
-                className={`block text-[14px] md:text-[16px] whitespace-nowrap transition-all duration-300 ${
-                  isRtl ? "font-rtl tracking-normal" : "tracking-[2px]"
+                className={`block text-[12px] sm:text-[14px] md:text-[16px] whitespace-nowrap transition-all duration-300 ${
+                  isRtl
+                    ? "font-rtl tracking-normal"
+                    : "tracking-[1px] sm:tracking-[2px]"
                 } ${
                   hovered === "projects"
                     ? "text-[#e11d2e]"
@@ -92,9 +94,12 @@ export function HomeFolio() {
                       : "text-[#4d5854] opacity-100"
                 }`}
               >
-                {hovered === "projects"
-                  ? labels.clickProjects
-                  : labels.projects}
+                <span className="md:hidden">{labels.projects}</span>
+                <span className="hidden md:inline">
+                  {hovered === "projects"
+                    ? labels.clickProjects
+                    : labels.projects}
+                </span>
               </span>
             </div>
           </Link>
@@ -146,8 +151,10 @@ export function HomeFolio() {
               }`}
             >
               <span
-                className={`block text-[14px] md:text-[16px] whitespace-nowrap transition-all duration-300 ${
-                  isRtl ? "font-rtl tracking-normal" : "tracking-[2px]"
+                className={`block text-[12px] sm:text-[14px] md:text-[16px] whitespace-nowrap transition-all duration-300 ${
+                  isRtl
+                    ? "font-rtl tracking-normal"
+                    : "tracking-[1px] sm:tracking-[2px]"
                 } ${
                   hovered === "about"
                     ? "text-[#e11d2e]"
@@ -156,7 +163,10 @@ export function HomeFolio() {
                       : "text-[#4d5854] opacity-100"
                 }`}
               >
-                {hovered === "about" ? labels.clickAbout : labels.about}
+                <span className="md:hidden">{labels.about}</span>
+                <span className="hidden md:inline">
+                  {hovered === "about" ? labels.clickAbout : labels.about}
+                </span>
               </span>
             </div>
           </Link>
@@ -208,8 +218,10 @@ export function HomeFolio() {
               }`}
             >
               <span
-                className={`block text-[14px] md:text-[16px] whitespace-nowrap transition-all duration-300 ${
-                  isRtl ? "font-rtl tracking-normal" : "tracking-[2px]"
+                className={`block text-[12px] sm:text-[14px] md:text-[16px] whitespace-nowrap transition-all duration-300 ${
+                  isRtl
+                    ? "font-rtl tracking-normal"
+                    : "tracking-[1px] sm:tracking-[2px]"
                 } ${
                   hovered === "news"
                     ? "text-[#e11d2e]"
@@ -218,7 +230,10 @@ export function HomeFolio() {
                       : "text-[#4d5854] opacity-100"
                 }`}
               >
-                {hovered === "news" ? labels.clickNews : labels.news}
+                <span className="md:hidden">{labels.news}</span>
+                <span className="hidden md:inline">
+                  {hovered === "news" ? labels.clickNews : labels.news}
+                </span>
               </span>
             </div>
           </Link>
@@ -240,8 +255,10 @@ export function HomeFolio() {
           >
             <div className="absolute inset-x-0 bottom-[48%] text-center px-2">
               <span
-                className={`block text-[14px] md:text-[16px] whitespace-nowrap transition-all duration-300 ${
-                  isRtl ? "font-rtl tracking-normal" : "tracking-[2px]"
+                className={`block text-[12px] sm:text-[14px] md:text-[16px] whitespace-nowrap transition-all duration-300 ${
+                  isRtl
+                    ? "font-rtl tracking-normal"
+                    : "tracking-[1px] sm:tracking-[2px]"
                 } ${
                   hovered === "contact"
                     ? "text-[#e11d2e]"

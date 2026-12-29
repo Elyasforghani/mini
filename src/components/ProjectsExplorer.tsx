@@ -70,7 +70,7 @@ export function ProjectsExplorer() {
           id="project-sidebar"
           className={`${
             mobileFilterOpen ? "flex" : "hidden"
-          } md:flex relative w-full md:w-[225px] shrink-0 h-auto md:h-full overflow-hidden flex-col px-4 py-3`}
+          } md:flex relative w-full md:w-[225px] shrink-0 max-h-[55%] md:max-h-none border-b md:border-b-0 border-[#4d585422] h-auto md:h-full overflow-hidden flex-col px-4 py-3`}
         >
           {/* Default filter list (#project-types) slides left when hovering a card */}
           <div

@@ -44,11 +44,11 @@ export function ProjectDetailView({ project }: { project: ProjectItem }) {
   return (
     <>
       <FolioFrame maxWidthClass="max-w-[1200px]">
-        <div className="w-full h-full flex flex-col lg:flex-row">
+        <div className="w-full h-full flex flex-col lg:flex-row overflow-y-auto lg:overflow-hidden nx-scroll">
           {/* Left Column (#project-brief) */}
           <aside
             id="project-brief"
-            className="w-full lg:w-[270px] shrink-0 h-auto lg:h-full flex flex-col justify-between px-4 py-4 overflow-y-auto nx-scroll"
+            className="w-full lg:w-[270px] shrink-0 h-auto lg:h-full flex flex-col justify-between px-4 py-4 overflow-visible lg:overflow-y-auto nx-scroll"
           >
             <div>
               <h1 className="text-[22px] leading-[28px] text-[#4d5854] font-semibold mb-4">
@@ -101,7 +101,7 @@ export function ProjectDetailView({ project }: { project: ProjectItem }) {
               </div>
             </div>
 
-            <div className="pt-5 sticky bottom-0 bg-white">
+            <div className="pt-5 lg:sticky lg:bottom-0 bg-white">
               <Link
                 href="/projects"
                 className="inline-flex items-center gap-1.5 text-[12px] text-[#4d5854] hover:text-[#e11d2e] transition-colors"
@@ -114,7 +114,7 @@ export function ProjectDetailView({ project }: { project: ProjectItem }) {
           <TaperedDivider className="hidden lg:block h-full" />
 
           {/* Center Column: Hero Photo + Editorial Description */}
-          <article className="flex-1 min-w-0 h-full overflow-y-auto nx-scroll px-4 lg:px-6 py-4">
+          <article className="flex-1 min-w-0 lg:h-full lg:overflow-y-auto nx-scroll px-4 lg:px-6 py-4">
             <div className="w-full aspect-[16/10] overflow-hidden rounded-[2px] bg-[#eceeed] mb-5">
               <img
                 src={project.heroImage}
@@ -130,7 +130,7 @@ export function ProjectDetailView({ project }: { project: ProjectItem }) {
           </article>
 
           {/* Right Column: Video Poster + 3-col Grayscale Gallery Grid */}
-          <div className="hidden lg:block w-[275px] shrink-0 h-full overflow-y-auto nx-scroll pr-4 pl-1 py-4">
+          <div className="block w-full lg:w-[275px] shrink-0 lg:h-full lg:overflow-y-auto nx-scroll px-4 lg:pr-4 lg:pl-1 py-4">
             {/* Square Video Card */}
             <button
               type="button"

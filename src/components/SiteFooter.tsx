@@ -39,20 +39,20 @@ export function SiteFooter() {
   return (
     <footer
       id="footer"
-      className="w-full flex justify-center py-5 px-4 bg-white"
+      className="w-full flex justify-center py-5 px-2 sm:px-4 bg-white"
     >
       <nav
         aria-label="Primary sections"
-        className="w-full max-w-[540px] flex items-center justify-between"
+        className="w-full max-w-[540px] flex items-center justify-between gap-1"
       >
         {navItems.map((item) => (
           <Link
             key={item.href}
             href={item.href}
-            className={`w-[19%] text-center text-[13px] md:text-[15px] py-0.5 transition-all duration-300 border-x whitespace-nowrap ${
+            className={`flex-1 text-center text-[11px] sm:text-[13px] md:text-[15px] py-0.5 transition-all duration-300 border-x whitespace-nowrap ${
               isRtl
                 ? "font-rtl tracking-normal"
-                : "tracking-[4px] md:tracking-[5px] hover:tracking-[1px]"
+                : "tracking-[1px] sm:tracking-[3px] md:tracking-[5px] md:hover:tracking-[1px]"
             } ${
               item.active
                 ? "border-[#e11d2e] text-[#e11d2e]"

@@ -31,9 +31,9 @@ async function NewsDetailLoader({
 
   return (
     <FolioFrame maxWidthClass="max-w-[970px]">
-      <div className="w-full h-full flex flex-col md:flex-row">
+      <div className="w-full h-full flex flex-col md:flex-row overflow-y-auto md:overflow-hidden nx-scroll">
         {/* Left Column: Image + Meta + Back */}
-        <div className="w-full md:w-[44%] shrink-0 h-auto md:h-full flex flex-col justify-between p-5 overflow-y-auto nx-scroll">
+        <div className="w-full md:w-[44%] shrink-0 h-auto md:h-full flex flex-col justify-between p-5 md:overflow-y-auto nx-scroll">
           <div>
             <div className="w-full aspect-[4/3] overflow-hidden rounded-[2px] bg-[#eceeed] mb-4">
               <img
@@ -62,7 +62,7 @@ async function NewsDetailLoader({
         <TaperedDivider className="hidden md:block h-full" />
 
         {/* Right Column: Editorial Copy */}
-        <article className="flex-1 h-full overflow-y-auto nx-scroll p-5 md:p-7">
+        <article className="flex-1 md:h-full md:overflow-y-auto nx-scroll p-5 md:p-7">
           <h1 className="text-[22px] md:text-[26px] leading-[32px] text-[#4d5854] font-semibold mb-5">
             {item.title}
           </h1>
